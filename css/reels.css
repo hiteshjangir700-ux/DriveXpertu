@@ -1,0 +1,493 @@
+/* ===== REELS PAGE SPECIFIC STYLES ===== */
+/* This file works with your existing style.css */
+
+/* Page Header */
+.page-header {
+    background: linear-gradient(135deg, var(--dark), #1a1a1a);
+    padding: 150px 0 80px;
+    text-align: center;
+    color: var(--light);
+    position: relative;
+    overflow: hidden;
+}
+
+.page-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" opacity="0.1"><path d="M50 0 L100 50 L50 100 L0 50 Z" fill="%23C5A572"/></svg>');
+    background-size: 100px;
+    animation: rotate 30s linear infinite;
+}
+
+.page-header h1 {
+    font-size: 56px;
+    font-family: var(--font-primary);
+    margin-bottom: 15px;
+    position: relative;
+    z-index: 1;
+    animation: fadeInUp 1s ease;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    position: relative;
+    z-index: 1;
+    animation: fadeInUp 1s ease 0.2s forwards;
+    opacity: 0;
+}
+
+.breadcrumb a {
+    color: var(--gray-400);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.breadcrumb a:hover {
+    color: var(--primary);
+}
+
+.breadcrumb i {
+    color: var(--primary);
+    font-size: 12px;
+}
+
+.breadcrumb span {
+    color: var(--primary);
+}
+
+/* ===== REELS STORIES SECTION ===== */
+.reels-stories {
+    padding: 40px 0 20px;
+    background: var(--light);
+    border-bottom: 1px solid var(--gray-300);
+}
+
+.stories-wrapper {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 10px 0;
+    scrollbar-width: none;
+}
+
+.stories-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.story-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    min-width: 70px;
+}
+
+.story-item.active .story-avatar {
+    background: linear-gradient(45deg, var(--primary), var(--primary-dark));
+    padding: 3px;
+}
+
+.story-avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    border: 2px solid transparent;
+}
+
+.story-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--light);
+}
+
+.story-plus {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 22px;
+    height: 22px;
+    background: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dark);
+    font-size: 12px;
+    border: 2px solid var(--light);
+}
+
+.story-name {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--gray-700);
+}
+
+/* ===== MAIN REELS SHOWCASE ===== */
+.reels-showcase {
+    padding: 40px 0 60px;
+    background: var(--gray-100);
+}
+
+.reels-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+/* Reel Card */
+.reel-card {
+    background: var(--light);
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: var(--transition);
+    border: 1px solid var(--gray-300);
+}
+
+.reel-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+}
+
+/* Video Container */
+.reel-video-container {
+    position: relative;
+    aspect-ratio: 9/16;
+    overflow: hidden;
+    background: var(--dark);
+}
+
+.reel-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Video Controls */
+.reel-play-pause {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(5px);
+    border: none;
+    color: var(--light);
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 0;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reel-video-container:hover .reel-play-pause {
+    opacity: 1;
+}
+
+.reel-sound {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    border: none;
+    color: var(--light);
+    font-size: 14px;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reel-sound:hover {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+/* Reel Content */
+.reel-content {
+    padding: 20px;
+}
+
+/* User Info */
+.reel-user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.reel-user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.reel-user-info h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 2px;
+}
+
+.reel-user-info span {
+    font-size: 12px;
+    color: var(--gray-500);
+}
+
+.reel-follow-btn {
+    margin-left: auto;
+    padding: 6px 15px;
+    background: var(--primary);
+    border: none;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--dark);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.reel-follow-btn:hover {
+    background: var(--primary-dark);
+    transform: scale(1.05);
+}
+
+/* Caption */
+.reel-caption {
+    font-size: 14px;
+    color: var(--gray-700);
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.reel-hashtag {
+    color: var(--primary);
+    font-weight: 500;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.reel-hashtag:hover {
+    text-decoration: underline;
+}
+
+/* Product Tag */
+.reel-product-tag {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--gray-100);
+    padding: 12px;
+    border-radius: var(--border-radius);
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: var(--transition);
+    border: 1px solid var(--gray-300);
+}
+
+.reel-product-tag:hover {
+    background: rgba(197, 165, 114, 0.1);
+    border-color: var(--primary);
+}
+
+.reel-product-tag img {
+    width: 50px;
+    height: 50px;
+    border-radius: var(--border-radius);
+    object-fit: cover;
+}
+
+.reel-product-tag h5 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 4px;
+}
+
+.reel-product-tag p {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.reel-product-tag p span {
+    font-size: 12px;
+    color: var(--gray-500);
+    text-decoration: line-through;
+    margin-left: 5px;
+    font-weight: 400;
+}
+
+.reel-product-tag .discount {
+    color: var(--success);
+    font-size: 12px;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+.reel-add-cart-btn {
+    margin-left: auto;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--primary);
+    border: none;
+    color: var(--dark);
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reel-add-cart-btn:hover {
+    background: var(--primary-dark);
+    transform: scale(1.1);
+}
+
+/* Actions */
+.reel-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-top: 15px;
+    border-top: 1px solid var(--gray-300);
+}
+
+.reel-action-item {
+    display: flex;
+    align-items: center;
+}
+
+.reel-action-item button {
+    background: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--gray-700);
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 14px;
+}
+
+.reel-action-item button:hover {
+    color: var(--primary);
+}
+
+.reel-action-item button i {
+    font-size: 18px;
+}
+
+.reel-action-item:last-child {
+    margin-left: auto;
+}
+
+.reel-like-btn.liked i {
+    color: #e74c3c;
+    font-weight: 900;
+}
+
+.reel-save-btn.saved i {
+    color: var(--primary);
+    font-weight: 900;
+}
+
+/* Load More */
+.reels-load-more {
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .reels-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .page-header h1 {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 992px) {
+    .page-header h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        padding: 120px 0 60px;
+    }
+    
+    .page-header h1 {
+        font-size: 36px;
+    }
+    
+    .reels-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .stories-wrapper {
+        gap: 10px;
+    }
+    
+    .story-item {
+        min-width: 60px;
+    }
+    
+    .story-avatar {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .reel-actions {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+    .reel-user-info {
+        flex-wrap: wrap;
+    }
+    
+    .reel-follow-btn {
+        margin-left: 0;
+        width: 100%;
+    }
+    
+    .reel-product-tag {
+        flex-wrap: wrap;
+    }
+    
+    .reel-add-cart-btn {
+        margin-left: 0;
+        width: 100%;
+        border-radius: var(--border-radius);
+    }
+}

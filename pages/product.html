@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | DriveXpert - Premium Car Accessories India</title>
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/product.css">
+</head>
+<body>
+
+    <!-- 🎯 Cursor Effect -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-trailer"></div>
+
+    <!-- 🎯 Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="loader-text">DriveXpert</div>
+            <div class="loader-progress">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 🎯 Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/images/logo.jpeg" class="logo">
+                <i class="fas fa-gem"></i>
+                <span>Drive<span class="lux">Xpert</span></span>
+            </a>
+
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="/pages/index.html">Home</a></li>
+                    <li><a href="/pages/reels.html">Reels</a></li>
+                    <li><a href="/pages/categories.html">Categories</a></li>
+                    <li><a href="/pages/featured.html">Featured</a></li>
+                    <li><a href="/pages/brands.html">Brands</a></li>
+                    <li><a href="/pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+                <button class="user-btn"><i class="fas fa-user"></i></button>
+                <button class="cart-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 🎯 Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Products</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Products Section with Filters -->
+    <section class="products-page">
+        <div class="container">
+            <div class="products-layout">
+                
+                <!-- Sidebar Filters -->
+                <aside class="products-sidebar">
+                    <div class="filter-widget">
+                        <h3>Search Products</h3>
+                        <div class="search-box">
+                            <input type="text" id="productSearch" placeholder="Search by name...">
+                            <button id="searchBtn"><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="filter-widget">
+                        <h3>Categories</h3>
+                        <ul class="category-list">
+                            <li><a href="#" class="active" data-category="all">All Products <span>(156)</span></a></li>
+                            <li><a href="#" data-category="interior">Interior <span>(42)</span></a></li>
+                            <li><a href="#" data-category="exterior">Lights <span>(38)</span></a></li>
+                            <li><a href="#" data-category="performance">Alloy Wheels <span>(24)</span></a></li>
+                            <li><a href="#" data-category="electronics">Care Product <span>(31)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="filter-widget">
+                        <h3>Price Range (₹)</h3>
+                        <div class="price-range">
+                            <div class="range-slider">
+                                <input type="range" min="0" max="100000" value="0" class="range-min" id="priceMin">
+                                <input type="range" min="0" max="100000" value="100000" class="range-max" id="priceMax">
+                            </div>
+                            <div class="price-values">
+                                <span>₹<span id="minPrice">0</span></span>
+                                <span>-</span>
+                                <span>₹<span id="maxPrice">100000</span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-widget">
+                        <h3>Rating</h3>
+                        <ul class="rating-list">
+                            <li><label><input type="checkbox" value="5"> <i class="fas fa-star"></i> 5 Star <span>(45)</span></label></li>
+                            <li><label><input type="checkbox" value="4.5"> <i class="fas fa-star"></i> 4.5 & above <span>(78)</span></label></li>
+                            <li><label><input type="checkbox" value="4"> <i class="fas fa-star"></i> 4.0 & above <span>(112)</span></label></li>
+                        </ul>
+                    </div>
+
+                    <div class="filter-widget">
+                        <h3>Availability</h3>
+                        <ul class="availability-list">
+                            <li><label><input type="checkbox" value="in-stock" checked> In Stock <span>(142)</span></label></li>
+                            <li><label><input type="checkbox" value="out-of-stock"> Out of Stock <span>(14)</span></label></li>
+                        </ul>
+                    </div>
+
+                    <div class="filter-actions">
+                        <button class="btn-primary" id="applyFilters">Apply Filters</button>
+                        <button class="btn-outline" id="clearFilters">Clear All</button>
+                    </div>
+                </aside>
+
+                <!-- Products Main Content -->
+                <main class="products-main">
+                    
+                    <!-- Products Toolbar -->
+                    <div class="products-toolbar">
+                        <div class="results-count">
+                            Showing <span id="startCount">1</span>-<span id="endCount">6</span> of <span id="totalCount">156</span> results
+                        </div>
+                        
+                        <div class="sort-options">
+                            <label for="sortBy">Sort by:</label>
+                            <select id="sortBy">
+                                <option value="default">Default</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="rating">Rating</option>
+                            </select>
+                        </div>
+
+                        <div class="view-options">
+                            <button class="view-btn active" data-view="grid"><i class="fas fa-th"></i></button>
+                            <button class="view-btn" data-view="list"><i class="fas fa-list"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Products Grid -->
+                    <div class="products-grid" id="productsContainer">
+                        <!-- Product 1 -->
+                        <div class="product-card" data-category="interior" data-price="24999" data-rating="4.8" data-stock="in-stock">
+                            <div class="product-badge">🔥 Bestseller</div>
+                            <div class="product-image">
+                                <img src="/images/staring weels.jpeg" alt="Carbon Fiber Steering">
+                                <div class="product-overlay">
+                                    <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Carbon Fiber Steering Wheel</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>(4.8 | 128 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current">₹24,999</span>
+                                    <span class="original">₹34,999</span>
+                                    <span class="discount">-29%</span>
+                                </div>
+                                <div class="product-stock in-stock">In Stock</div>
+                                <button class="add-to-cart-btn">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="product-card" data-category="interior" data-price="18499" data-rating="4.9" data-stock="in-stock">
+                            <div class="product-badge premium">✨ Premium</div>
+                            <div class="product-image">
+                                <img src="/images/seat cover 2.jpeg" alt="Leather Seat Covers">
+                                <div class="product-overlay">
+                                    <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Premium Leather Seat Covers</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.9 | 256 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current">₹18,499</span>
+                                    <span class="original">₹22,999</span>
+                                    <span class="discount">-20%</span>
+                                </div>
+                                <div class="product-stock in-stock">In Stock</div>
+                                <button class="add-to-cart-btn">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="product-card" data-category="performance" data-price="85999" data-rating="4.7" data-stock="in-stock">
+                            <div class="product-badge">⚡ New</div>
+                            <div class="product-image">
+                                <img src="/images/alloy weels1.jpeg" alt="Alloy Wheels">
+                                <div class="product-overlay">
+                                    <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Forged Alloy Wheels (Set of 4)</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>(4.7 | 89 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current">₹85,999</span>
+                                    <span class="original">₹1,15,999</span>
+                                    <span class="discount">-26%</span>
+                                </div>
+                                <div class="product-stock in-stock">In Stock</div>
+                                <button class="add-to-cart-btn">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Product 4 -->
+                        <div class="product-card" data-category="electronics" data-price="32999" data-rating="5.0" data-stock="in-stock">
+                            <div class="product-badge">📱 Trending</div>
+                            <div class="product-image">
+                                <img src="/images/LED headlights.jpeg" alt="LED Headlights">
+                                <div class="product-overlay">
+                                    <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Laser LED Headlights (Pair)</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(5.0 | 342 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current">₹32,999</span>
+                                    <span class="original">₹45,999</span>
+                                    <span class="discount">-28%</span>
+                                </div>
+                                <div class="product-stock in-stock">In Stock</div>
+                                <button class="add-to-cart-btn">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Product 5 -->
+                        <div class="product-card" data-category="performance" data-price="42499" data-rating="4.9" data-stock="in-stock">
+                            <div class="product-badge">🎵 Hot</div>
+                            <div class="product-image">
+                                <img src="/images/exhaust system.jpeg" alt="Exhaust System">
+                                <div class="product-overlay">
+                                    <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Performance Exhaust System</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.9 | 167 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current">₹42,499</span>
+                                    <span class="original">₹58,999</span>
+                                    <span class="discount">-28%</span>
+                                </div>
+                                <div class="product-stock in-stock">In Stock</div>
+                                <button class="add-to-cart-btn">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Product 6 -->
+                        <div class="product-card" data-category="exterior" data-price="19999" data-rating="4.8" data-stock="out-of-stock">
+                            <div class="product-badge">✨ Limited</div>
+                            <div class="product-image">
+                                <img src="/images/spoiler.jpeg" alt="Spoiler">
+                                <div class="product-overlay">
+                                    <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Carbon Fiber Rear Spoiler</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>(4.8 | 73 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current">₹19,999</span>
+                                    <span class="original">₹27,999</span>
+                                    <span class="discount">-29%</span>
+                                </div>
+                                <div class="product-stock out-of-stock">Out of Stock</div>
+                                <button class="add-to-cart-btn" disabled>Out of Stock</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="page-btn prev" disabled><i class="fas fa-chevron-left"></i></button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <button class="page-btn">4</button>
+                        <button class="page-btn">5</button>
+                        <button class="page-btn next"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3>Free Shipping</h3>
+                    <p>On orders above ₹10099</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield"></i>
+                    </div>
+                    <h3>2.5 Year Warranty</h3>
+                    <p>On all products</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-rotate-left"></i>
+                    </div>
+                    <h3>7 Days Return</h3>
+                    <p>Easy returns policy</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-indian-rupee-sign"></i>
+                    </div>
+                    <h3>COD Available</h3>
+                    <p>Pay when you receive</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Join the DriveXpert Family</h2>
+                <p>Subscribe to get exclusive offers and 10% off on your first order</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-gem"></i>
+                        <span>Drive<span class="lux">Xpert</span></span>
+                    </div>
+                    <p>India's premier destination for premium car accessories.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/hitesh_j7106"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/17xw2ZrKHj/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://youtube.com/@hiteshjangra7477"><i class="fab fa-youtube"></i></a>
+                        <a href="https://call.whatsapp.com/video/SRJd2fvhJV24P52q9Sn6r1"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/pages/aboutus.html">About Us</a></li>
+                        <li><a href="/pages/contact.html">Contact Us</a></li>
+                        <li><a href="/pages/faq.html">FAQs</a></li>
+                        <li><a href="/pages/shipping.html">Shipping Policy</a></li>
+                        <li><a href="/pages/terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Interior</a></li>
+                        <li><a href="#">Lights</a></li>
+                        <li><a href="#">Alloy Wheels</a></li>
+                        <li><a href="#">Care Products</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> support@drivexpert.in</li>
+                        <li><i class="fas fa-clock"></i> Mon - Sat: 10AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 DriveXpert. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-rupay"></i>
+                    <i class="fab fa-google-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 🎯 Quick View Modal -->
+    <div class="modal" id="quickViewModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- 🎯 Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-amount">₹0</span>
+            </div>
+            <button class="btn-primary checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- 🎯 Back to Top -->
+    <button class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="/js/backend.js"></script>
+    <script src="/js/product.js"></script>
+</body>
+</html>

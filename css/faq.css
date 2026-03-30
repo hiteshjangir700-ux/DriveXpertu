@@ -1,0 +1,433 @@
+/* ===== FAQ PAGE SPECIFIC STYLES ===== */
+/* This file works with your existing style.css */
+
+/* Page Header */
+.page-header {
+    background: linear-gradient(135deg, var(--dark), #1a1a1a);
+    padding: 150px 0 80px;
+    text-align: center;
+    color: var(--light);
+    position: relative;
+    overflow: hidden;
+}
+
+.page-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" opacity="0.1"><path d="M50 0 L100 50 L50 100 L0 50 Z" fill="%23C5A572"/></svg>');
+    background-size: 100px;
+    animation: rotate 30s linear infinite;
+}
+
+.page-header h1 {
+    font-size: 56px;
+    font-family: var(--font-primary);
+    margin-bottom: 15px;
+    position: relative;
+    z-index: 1;
+    animation: fadeInUp 1s ease;
+}
+
+/* ===== FAQ SEARCH SECTION ===== */
+.faq-search-section {
+    padding: 60px 0 30px;
+    background: var(--light);
+}
+
+.faq-search-wrapper {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.faq-search-wrapper h2 {
+    font-size: 32px;
+    font-family: var(--font-primary);
+    color: var(--dark);
+    margin-bottom: 30px;
+}
+
+.faq-search-box {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.faq-search-box input {
+    flex: 1;
+    padding: 18px 25px;
+    border: 2px solid var(--gray-300);
+    border-radius: 50px;
+    font-size: 16px;
+    transition: var(--transition);
+}
+
+.faq-search-box input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(197, 165, 114, 0.1);
+}
+
+.faq-search-box button {
+    width: 60px;
+    height: 60px;
+    background: var(--primary);
+    border: none;
+    border-radius: 50%;
+    color: var(--dark);
+    font-size: 20px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.faq-search-box button:hover {
+    background: var(--primary-dark);
+    transform: scale(1.05);
+}
+
+.popular-searches {
+    color: var(--gray-600);
+    font-size: 14px;
+}
+
+.popular-searches a {
+    color: var(--primary);
+    text-decoration: none;
+    margin: 0 3px;
+}
+
+.popular-searches a:hover {
+    text-decoration: underline;
+}
+
+/* ===== FAQ CATEGORY TABS ===== */
+.faq-categories {
+    padding: 0 0 30px;
+    background: var(--light);
+    border-bottom: 1px solid var(--gray-300);
+}
+
+.faq-category-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.cat-tab {
+    padding: 12px 25px;
+    border: 2px solid var(--gray-300);
+    background: transparent;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    color: var(--gray-700);
+}
+
+.cat-tab:hover,
+.cat-tab.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--dark);
+}
+
+/* ===== MAIN FAQ SECTION ===== */
+.faq-main {
+    padding: 60px 0;
+    background: var(--gray-100);
+}
+
+.faq-grid {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.faq-category {
+    margin-bottom: 50px;
+}
+
+.faq-category:last-child {
+    margin-bottom: 0;
+}
+
+.category-title {
+    font-size: 28px;
+    font-family: var(--font-primary);
+    color: var(--dark);
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.category-title i {
+    color: var(--primary);
+    font-size: 28px;
+}
+
+.faq-items {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* FAQ Item */
+.faq-item {
+    background: var(--light);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.faq-item:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.faq-question {
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.faq-question:hover {
+    background: rgba(197, 165, 114, 0.05);
+}
+
+.faq-question h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dark);
+    margin: 0;
+    padding-right: 20px;
+}
+
+.faq-toggle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--gray-200);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+    flex-shrink: 0;
+}
+
+.faq-item.active .faq-toggle {
+    background: var(--primary);
+    transform: rotate(45deg);
+}
+
+.faq-item.active .faq-toggle i {
+    color: var(--dark);
+}
+
+.faq-answer {
+    padding: 0 25px;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.faq-item.active .faq-answer {
+    padding: 0 25px 25px;
+    max-height: 500px;
+}
+
+.faq-answer p {
+    color: var(--gray-700);
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.faq-answer ul,
+.faq-answer ol {
+    margin-left: 20px;
+    margin-bottom: 15px;
+    color: var(--gray-700);
+}
+
+.faq-answer li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.faq-answer strong {
+    color: var(--primary);
+}
+
+/* Still Have Questions */
+.still-questions {
+    margin-top: 60px;
+}
+
+.questions-card {
+    background: linear-gradient(135deg, var(--dark), #1a1a1a);
+    border-radius: var(--border-radius-lg);
+    padding: 50px;
+    text-align: center;
+    color: var(--light);
+}
+
+.questions-card i {
+    font-size: 60px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.questions-card h3 {
+    font-size: 28px;
+    font-family: var(--font-primary);
+    margin-bottom: 15px;
+}
+
+.questions-card p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.questions-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.questions-buttons .btn-primary {
+    background: var(--primary);
+    color: var(--dark);
+    padding: 15px 35px;
+}
+
+.questions-buttons .btn-outline {
+    border-color: var(--primary);
+    color: var(--primary);
+    padding: 15px 35px;
+}
+
+.questions-buttons .btn-outline:hover {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+/* No Results */
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+    background: var(--light);
+    border-radius: var(--border-radius-lg);
+    margin: 30px 0;
+}
+
+.no-results i {
+    font-size: 60px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.no-results h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: var(--dark);
+}
+
+.no-results p {
+    color: var(--gray-600);
+    margin-bottom: 20px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1200px) {
+    .faq-category-tabs {
+        gap: 10px;
+    }
+    
+    .cat-tab {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 992px) {
+    .page-header h1 {
+        font-size: 48px;
+    }
+    
+    .faq-search-wrapper h2 {
+        font-size: 28px;
+    }
+    
+    .category-title {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 36px;
+    }
+    
+    .faq-search-wrapper h2 {
+        font-size: 24px;
+    }
+    
+    .faq-search-box {
+        flex-direction: column;
+    }
+    
+    .faq-search-box button {
+        width: 100%;
+        border-radius: 50px;
+    }
+    
+    .faq-category-tabs {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+    
+    .cat-tab {
+        width: 100%;
+    }
+    
+    .questions-card {
+        padding: 30px 20px;
+    }
+    
+    .questions-buttons {
+        flex-direction: column;
+    }
+    
+    .faq-question h3 {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .category-title {
+        font-size: 20px;
+    }
+    
+    .faq-question {
+        padding: 15px;
+    }
+    
+    .faq-answer {
+        padding: 0 15px;
+    }
+    
+    .faq-item.active .faq-answer {
+        padding: 0 15px 15px;
+    }
+}

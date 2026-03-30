@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs | DriveXpert - Premium Car Accessories India</title>
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/faq.css">
+</head>
+<body>
+
+    <!-- 🎯 Cursor Effect -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-trailer"></div>
+
+    <!-- 🎯 Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="loader-text">DriveXpert</div>
+            <div class="loader-progress">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 🎯 Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/images/logo.jpeg" class="logo">
+                <i class="fas fa-gem"></i>
+                <span>Drive<span class="lux">Xpert</span></span>
+            </a>
+
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="reels.html">Reels</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="featured.html">Featured</a></li>
+                    <li><a href="brands.html">Brands</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+                <button class="user-btn"><i class="fas fa-user"></i></button>
+                <button class="cart-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 🎯 Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Frequently Asked Questions</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>FAQs</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Search FAQ Section -->
+    <section class="faq-search-section">
+        <div class="container">
+            <div class="faq-search-wrapper">
+                <h2>How can we help you?</h2>
+                <div class="faq-search-box">
+                    <input type="text" id="faqSearch" placeholder="Search your question...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <p class="popular-searches">
+                    Popular searches: 
+                    <a href="#">shipping</a>, 
+                    <a href="#">return policy</a>, 
+                    <a href="#">warranty</a>, 
+                    <a href="#">payment</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 FAQ Categories -->
+    <section class="faq-categories">
+        <div class="container">
+            <div class="faq-category-tabs">
+                <button class="cat-tab active" data-cat="all">All Questions</button>
+                <button class="cat-tab" data-cat="orders">Orders & Shipping</button>
+                <button class="cat-tab" data-cat="returns">Returns & Refunds</button>
+                <button class="cat-tab" data-cat="products">Products & Warranty</button>
+                <button class="cat-tab" data-cat="payment">Payments & COD</button>
+                <button class="cat-tab" data-cat="account">Account & Support</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Main FAQ Section -->
+    <section class="faq-main">
+        <div class="container">
+            <div class="faq-grid">
+                
+                <!-- Orders & Shipping Category -->
+                <div class="faq-category" data-category="orders">
+                    <h2 class="category-title">
+                        <i class="fas fa-truck"></i>
+                        Orders & Shipping
+                    </h2>
+                    
+                    <div class="faq-items">
+                        <!-- FAQ 1 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>How can I track my order?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>You can track your order by following these steps:</p>
+                                <ol>
+                                    <li>Log in to your DriveXpert account</li>
+                                    <li>Go to "My Orders" section</li>
+                                    <li>Click on "Track Order" for your specific order</li>
+                                    <li>You'll see real-time tracking updates</li>
+                                </ol>
+                                <p>You'll also receive tracking details via email and SMS once your order is shipped.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 2 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>How long does shipping take?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Shipping times vary based on your location:</p>
+                                <ul>
+                                    <li><strong>Metro Cities:</strong> 2-3 business days</li>
+                                    <li><strong>Urban Areas:</strong> 3-5 business days</li>
+                                    <li><strong>Rural Areas:</strong> 5-7 business days</li>
+                                    <li><strong>Express Shipping:</strong> 1-2 business days (extra charges apply)</li>
+                                </ul>
+                                <p>All orders are processed within 24 hours of placement.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 3 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Do you offer free shipping?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes! We offer free shipping on all orders above ₹10,099. For orders below this amount, a flat shipping fee of ₹99 applies.</p>
+                                <p>We also have free shipping promotions during festive seasons - keep an eye on our website!</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 4 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Can I change my delivery address after ordering?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes, you can change your delivery address if the order hasn't been shipped yet. To do this:</p>
+                                <ol>
+                                    <li>Go to "My Orders" in your account</li>
+                                    <li>Click on the order you want to modify</li>
+                                    <li>Select "Change Address" option</li>
+                                    <li>Enter new address and save</li>
+                                </ol>
+                                <p>Once the order is shipped, address cannot be changed.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 5 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Do you ship internationally?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Currently, we only ship within India. However, we're working on international shipping and will announce it soon! Join our newsletter to get updates.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Returns & Refunds Category -->
+                <div class="faq-category" data-category="returns">
+                    <h2 class="category-title">
+                        <i class="fas fa-undo-alt"></i>
+                        Returns & Refunds
+                    </h2>
+                    
+                    <div class="faq-items">
+                        <!-- FAQ 6 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>What is your return policy?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We offer a 7-day easy return policy on all products. Conditions:</p>
+                                <ul>
+                                    <li>Product must be unused and in original packaging</li>
+                                    <li>All tags and labels must be intact</li>
+                                    <li>Return request must be raised within 7 days of delivery</li>
+                                    <li>Free return shipping for defective products</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 7 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>How do I initiate a return?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>To initiate a return:</p>
+                                <ol>
+                                    <li>Log in to your DriveXpert account</li>
+                                    <li>Go to "My Orders" section</li>
+                                    <li>Click on "Return" for the product you want to return</li>
+                                    <li>Select reason for return and submit</li>
+                                    <li>Our team will contact you within 24 hours</li>
+                                </ol>
+                                <p>You can also contact our support team at support@drivexpert.in</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 8 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>How long does refund take?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Refund processing times:</p>
+                                <ul>
+                                    <li><strong>UPI/Card Payments:</strong> 5-7 business days</li>
+                                    <li><strong>Net Banking:</strong> 5-7 business days</li>
+                                    <li><strong>COD Orders:</strong> Refund via bank transfer in 7-10 days</li>
+                                </ul>
+                                <p>Once processed, refund amount will reflect in your account within 24-48 hours.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 9 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Can I exchange a product instead of returning?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes, we offer exchange for size/color variations. Simply initiate a return and select "Exchange" option. You can choose the new variant during the process. Additional price difference will be collected or refunded accordingly.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 10 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>What if I receive a damaged product?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>If you receive a damaged product:</p>
+                                <ol>
+                                    <li>Take clear photos/videos of the damaged product</li>
+                                    <li>Raise a return request within 48 hours</li>
+                                    <li>Upload the photos in the return form</li>
+                                    <li>Our team will verify and process replacement immediately</li>
+                                </ol>
+                                <p>We'll arrange free pickup and send a replacement at no extra cost.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Products & Warranty Category -->
+                <div class="faq-category" data-category="products">
+                    <h2 class="category-title">
+                        <i class="fas fa-box"></i>
+                        Products & Warranty
+                    </h2>
+                    
+                    <div class="faq-items">
+                        <!-- FAQ 11 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Are your products genuine?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Absolutely! We are authorized dealers for all brands we sell. Every product comes with:</p>
+                                <ul>
+                                    <li>Original manufacturer packaging</li>
+                                    <li>Brand warranty card</li>
+                                    <li>QR code for verification</li>
+                                    <li>Invoice with GST</li>
+                                </ul>
+                                <p>We have direct partnerships with brands like JBL, Philips, 3M, Bosch, and more.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 12 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>What is the warranty period?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Warranty varies by product:</p>
+                                <ul>
+                                    <li><strong>Electronics:</strong> 1-2 years manufacturer warranty</li>
+                                    <li><strong>Performance Parts:</strong> 2-3 years warranty</li>
+                                    <li><strong>Car Care Products:</strong> 6 months to 1 year</li>
+                                    <li><strong>Accessories:</strong> 1 year warranty</li>
+                                </ul>
+                                <p>All products come with a minimum of 2.5 years warranty from DriveXpert.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 13 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>How do I claim warranty?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>To claim warranty:</p>
+                                <ol>
+                                    <li>Contact our support team with order details</li>
+                                    <li>Share photos/videos of the issue</li>
+                                    <li>Our team will verify and guide you</li>
+                                    <li>For genuine issues, we'll arrange replacement</li>
+                                </ol>
+                                <p>Warranty claims are usually processed within 3-5 business days.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 14 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Do you provide installation service?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes, we have partnered installation centers in major cities. For select products, we offer:</p>
+                                <ul>
+                                    <li>Free installation support (video calls)</li>
+                                    <li>Paid professional installation at partner centers</li>
+                                    <li>Installation guides and manuals with every product</li>
+                                </ul>
+                                <p>Contact our support team for installation assistance.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 15 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Are all products compatible with my car?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Each product page has a compatibility checker. You can:</p>
+                                <ul>
+                                    <li>Enter your car model to check compatibility</li>
+                                    <li>Check the "Fits" section on product page</li>
+                                    <li>Contact us with your car details for confirmation</li>
+                                </ul>
+                                <p>Our team can help you find the right products for your specific car model.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Payments & COD Category -->
+                <div class="faq-category" data-category="payment">
+                    <h2 class="category-title">
+                        <i class="fas fa-credit-card"></i>
+                        Payments & COD
+                    </h2>
+                    
+                    <div class="faq-items">
+                        <!-- FAQ 16 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>What payment methods do you accept?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We accept multiple payment methods:</p>
+                                <ul>
+                                    <li>Credit Cards (Visa, MasterCard, Amex, RuPay)</li>
+                                    <li>Debit Cards (All banks)</li>
+                                    <li>UPI (Google Pay, PhonePe, Paytm, BHIM)</li>
+                                    <li>Net Banking (All major banks)</li>
+                                    <li>Wallets (Paytm, Amazon Pay, Mobikwik)</li>
+                                    <li>Cash on Delivery (COD)</li>
+                                    <li>EMI Options (on select cards)</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 17 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Do you offer Cash on Delivery (COD)?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes, we offer COD on all orders above ₹500. Details:</p>
+                                <ul>
+                                    <li>No extra charges for orders above ₹1000</li>
+                                    <li>₹50 COD charges for orders below ₹1000</li>
+                                    <li>Maximum COD order value: ₹50,000</li>
+                                    <li>Cash payment at time of delivery</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 18 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Is online payment secure?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Absolutely! We use industry-standard security:</p>
+                                <ul>
+                                    <li>256-bit SSL encryption</li>
+                                    <li>PCI DSS compliant payment gateway</li>
+                                    <li>No storage of card details</li>
+                                    <li>3D Secure authentication</li>
+                                    <li>Razorpay secure checkout</li>
+                                </ul>
+                                <p>Your payment information is completely safe with us.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 19 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Can I use multiple payment methods?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Currently, we don't support split payments (using multiple methods for one order). You can use any single payment method of your choice - card, UPI, wallet, or COD.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 20 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>What if my payment fails but money is deducted?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>If payment fails but amount is deducted:</p>
+                                <ol>
+                                    <li>Don't worry, this is temporary</li>
+                                    <li>Amount will be auto-refunded within 5-7 working days</li>
+                                    <li>You'll receive confirmation via email</li>
+                                    <li>Contact us if refund doesn't happen within 7 days</li>
+                                </ol>
+                                <p>We'll help you track and expedite the refund process.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Account & Support Category -->
+                <div class="faq-category" data-category="account">
+                    <h2 class="category-title">
+                        <i class="fas fa-user-circle"></i>
+                        Account & Support
+                    </h2>
+                    
+                    <div class="faq-items">
+                        <!-- FAQ 21 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>How do I create an account?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Creating an account is easy:</p>
+                                <ol>
+                                    <li>Click on "User" icon at top right</li>
+                                    <li>Select "Create Account"</li>
+                                    <li>Enter your email and mobile number</li>
+                                    <li>Set a password</li>
+                                    <li>Verify via OTP</li>
+                                </ol>
+                                <p>You can also sign up using Google or Facebook.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 22 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>I forgot my password. What should I do?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>To reset your password:</p>
+                                <ol>
+                                    <li>Click on "Login"</li>
+                                    <li>Select "Forgot Password"</li>
+                                    <li>Enter your registered email</li>
+                                    <li>You'll receive reset link via email</li>
+                                    <li>Create new password and login</li>
+                                </ol>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 23 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>How can I contact customer support?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>You can reach us through multiple channels:</p>
+                                <ul>
+                                    <li><strong>Phone:</strong> +91 98765 43210 (Mon-Sat, 10AM-7PM)</li>
+                                    <li><strong>Email:</strong> support@drivexpert.in (24/7 support)</li>
+                                    <li><strong>Live Chat:</strong> Available on website (9AM-9PM)</li>
+                                    <li><strong>WhatsApp:</strong> +91 98765 43210</li>
+                                    <li><strong>Social Media:</strong> DM on Instagram/Facebook</li>
+                                </ul>
+                                <p>Average response time: 2-4 hours</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 24 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Do you have a mobile app?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes! Our mobile app is available on:</p>
+                                <ul>
+                                    <li><strong>Google Play Store:</strong> For Android users</li>
+                                    <li><strong>Apple App Store:</strong> For iOS users</li>
+                                </ul>
+                                <p>Download the app for exclusive app-only offers and faster shopping experience.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 25 -->
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>How do I subscribe to newsletter?</h3>
+                                <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>You can subscribe to our newsletter by:</p>
+                                <ol>
+                                    <li>Entering your email in the newsletter section at bottom of any page</li>
+                                    <li>Checking "Subscribe to newsletter" during account creation</li>
+                                    <li>Updating preferences in your account settings</li>
+                                </ol>
+                                <p>Get 10% off on your first order when you subscribe!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Still Have Questions -->
+            <div class="still-questions">
+                <div class="questions-card">
+                    <i class="fas fa-question-circle"></i>
+                    <h3>Still have questions?</h3>
+                    <p>Can't find the answer you're looking for? Please chat with our friendly team.</p>
+                    <div class="questions-buttons">
+                        <a href="/pages/contact.html" class="btn-primary">Contact Us</a>
+                        <a href="#" class="btn-outline">Live Chat</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3>Free Shipping</h3>
+                    <p>On orders above ₹10099</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield"></i>
+                    </div>
+                    <h3>2.5 Year Warranty</h3>
+                    <p>On all products</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-rotate-left"></i>
+                    </div>
+                    <h3>7 Days Return</h3>
+                    <p>Easy returns policy</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-indian-rupee-sign"></i>
+                    </div>
+                    <h3>COD Available</h3>
+                    <p>Pay when you receive</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Join the DriveXpert Family</h2>
+                <p>Subscribe to get exclusive offers and 10% off on your first order</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-gem"></i>
+                        <span>Drive<span class="lux">Xpert</span></span>
+                    </div>
+                    <p>India's premier destination for premium car accessories.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/hitesh_j7106"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/17xw2ZrKHj/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://youtube.com/@hiteshjangra7477"><i class="fab fa-youtube"></i></a>
+                        <a href="https://call.whatsapp.com/video/SRJd2fvhJV24P52q9Sn6r1"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/pages/aboutus.html">About Us</a></li>
+                        <li><a href="/pages/contact.html">Contact Us</a></li>
+                        <li><a href="/pages/faq.html">FAQs</a></li>
+                        <li><a href="/pages/shipping.html">Shipping Policy</a></li>
+                        <li><a href="/pages/privacy.html">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Interior</a></li>
+                        <li><a href="#">Lights</a></li>
+                        <li><a href="#">Alloy Wheels</a></li>
+                        <li><a href="#">Care Products</a></li>
+                        <li><a href="#">Performance</a></li>
+                        <li><a href="#">Audio</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> support@drivexpert.in</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 42, Auto Hub, Andheri East, Mumbai - 400093</li>
+                        <li><i class="fas fa-clock"></i> Mon - Sat: 10AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 DriveXpert. All rights reserved. Made with ❤️ in India</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-rupay"></i>
+                    <i class="fab fa-google-pay"></i>
+                    <i class="fab fa-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 🎯 Back to Top -->
+    <button class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="/js/backend.js"></script>
+    <script src="/js/faq.js"></script>
+</body>
+</html>

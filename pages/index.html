@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveXpert | Premium Car Accessories India</title>
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- 🎯 Cursor Effect -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-trailer"></div>
+
+    <!-- 🎯 Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="loader-text">DriveXpert</div>
+            <div class="loader-progress">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 🎯 Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/images/logo.jpeg" class="logo">
+                <i class="fas fa-gem"></i>
+                <span>Drive<span class="lux">Xpert</span></span>
+            </a>
+
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="/pages/index.html" class="active">Home</a></li>
+                    <li><a href="/pages/product.html">Products</a></li>
+                    <li><a href="/pages/categories.html">Categories</a></li>
+                    <li><a href="/pages/featured.html">Featured</a></li>
+                    <li><a href="/pages/brands.html">Brands</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+                <button class="user-btn"><i class="fas fa-user"></i></button>
+                <button class="cart-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 🎯 Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <div class="slide-bg">
+                    <video autoplay muted loop class="hero-video">
+                        <source src="https://player.vimeo.com/external/370331493.sd.mp4?s=90bf22c1e9d9c7f653d0a556344566d6f46fc22f&profile_id=139&oauth2_token_id=57447761" type="video/mp4">
+                    </video>
+                </div>
+                <div class="slide-content">
+                    <span class="slide-subtitle">Premium Car Accessories</span>
+                    <h1 class="slide-title">Elevate Your<br>Drive Experience</h1>
+                    <p class="slide-desc">Discover luxury accessories crafted for the discerning car enthusiast</p>
+                    <div class="slide-btns">
+                        <a href="/pages/product.html" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+                        <a href="/pages/reels.html" class="btn-secondary">Watch Reels <i class="fas fa-play"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>  
+
+        <div class="hero-social">
+            <a href="https://www.instagram.com/hitesh_j7106?igsh=MWpobThuZ3V1MGd0ZA=="><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/17xw2ZrKHj/"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://youtube.com/@hiteshjangra7477?si=c3fJfV9MpxdbHC_U"><i class="fab fa-youtube"></i></a>
+        </div>
+    </section>
+
+    <!-- 🎯 Marque Brands -->
+
+    <div class="brands-marque">
+        <div class="marque-track">
+            <div class="marque-item">100% Genuine Product</div>
+            <div class="marque-item">JBL</div>
+            <div class="marque-item">Philips</div>
+            <div class="marque-item">Sony</div>
+            <div class="marque-item">Blaupunkt</div>
+            <div class="marque-item">Pioneer</div>
+            <div class="marque-item">Hella</div>
+            <div class="marque-item">Osram</div>
+            <div class="marque-item">3M</div>
+            <div class="marque-item">Michelin</div>
+        </div>
+    </div>
+
+    <!-- 🎯 Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Premium Collection</span>
+                <h2 class="section-title">Featured Accessories</h2>
+                <p class="section-desc">Hand-picked premium products for your beloved car</p>
+            </div>
+
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="interior">Interior</button>
+                <button class="filter-btn" data-filter="exterior"> Lights</button>
+                <button class="filter-btn" data-filter="performance">Alloy Wheels</button>
+                <button class="filter-btn" data-filter="electronics">Care Product</button>
+                
+ 
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="interior">
+                    <div class="product-badge">🔥 Bestseller</div>
+                    <div class="product-image">
+                        <img src="/images/staring weels.jpeg" alt="Carbon Fiber Steering">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Carbon Fiber Steering Wheel</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.8 | 128 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₹24,999</span>
+                            <span class="original">₹34,999</span>
+                            <span class="discount">-29%</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="interior">
+                    <div class="product-badge premium">✨ Premium</div>
+                    <div class="product-image">
+                        <img src="/images/seat cover 2.jpeg" alt="Leather Seat Covers">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Leather Seat Covers</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9 | 256 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₹18,499</span>
+                            <span class="original">₹22,999</span>
+                            <span class="discount">-20%</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="performance">
+                    <div class="product-badge">⚡ New</div>
+                    <div class="product-image">
+                        <img src="/images/alloy weels1.jpeg" alt="Alloy Wheels">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Forged Alloy Wheels (Set of 4)</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.7 | 89 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₹85,999</span>
+                            <span class="original">₹1,15,999</span>
+                            <span class="discount">-26%</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="electronics">
+                    <div class="product-badge">📱 Trending</div>
+                    <div class="product-image">
+                        <img src="/images/LED headlights.jpeg" alt="LED Headlights">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Laser LED Headlights (Pair)</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0 | 342 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₹32,999</span>
+                            <span class="original">₹45,999</span>
+                            <span class="discount">-28%</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="performance">
+                    <div class="product-badge">🎵 Hot</div>
+                    <div class="product-image">
+                        <img src="/images/exhaust system.jpeg" alt="Exhaust System">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Performance Exhaust System</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.7 | 167 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₹42,499</span>
+                            <span class="original">₹58,999</span>
+                            <span class="discount">-28%</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="exterior">
+                    <div class="product-badge">✨ Limited</div>
+                    <div class="product-image">
+                        <img src="/images/spoiler.jpeg" alt="Spoiler">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Carbon Fiber Rear Spoiler</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.8 | 73 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₹19,999</span>
+                            <span class="original">₹27,999</span>
+                            <span class="discount">-29%</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="view-more">
+                <button class="btn-outline">View All Products <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Reels Section (Instagram Style) -->
+    <section id="reels" class="reels-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Watch & Shop</span>
+                <h2 class="section-title">Product Reels</h2>
+                <p class="section-desc">See our products in action through short videos</p>
+            </div>
+
+            <div class="reels-container">
+                <div class="swiper reels-slider">
+                    <div class="swiper-wrapper">
+                        <!-- Reel 1 -->
+                        <div class="swiper-slide">
+                            <div class="reel-card">
+                                <video class="reel-video" loop muted playsinline>
+                                    <source src="/video/staring video.mp4" type="video/mp4">
+                                </video>
+                                <div class="reel-overlay">
+                                    <button class="reel-play"><i class="fas fa-play"></i></button>
+                                    <div class="reel-info">
+                                        <h4>Carbon Fiber Steering</h4>
+                                        <p>₹24,999</p>
+                                        <button class="reel-add-to-cart">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Reel 2 -->
+                        <div class="swiper-slide">
+                            <div class="reel-card">
+                                <video class="reel-video" loop muted playsinline>
+                                    <source src="/video/LED video.mp4" type="video/mp4">
+                                </video>
+                                <div class="reel-overlay">
+                                    <button class="reel-play"><i class="fas fa-play"></i></button>
+                                    <div class="reel-info">
+                                        <h4>LED Headlights</h4>
+                                        <p>₹32,999</p>
+                                        <button class="reel-add-to-cart">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Reel 3 -->
+                        <div class="swiper-slide">
+                            <div class="reel-card">
+                                <video class="reel-video" loop muted playsinline>
+                                    <source src="/video/exaust video.mp4" type="video/mp4">
+                                </video>
+                                <div class="reel-overlay">
+                                    <button class="reel-play"><i class="fas fa-play"></i></button>
+                                    <div class="reel-info">
+                                        <h4>Exhaust System</h4>
+                                        <p>₹42,499</p>
+                                        <button class="reel-add-to-cart">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Reel 4 -->
+                        <div class="swiper-slide">
+                            <div class="reel-card">
+                                <video class="reel-video" loop muted playsinline>
+                                    <source src="/video/seat cover.mp4" type="video/mp4">
+                                </video>
+                                <div class="reel-overlay">
+                                    <button class="reel-play"><i class="fas fa-play"></i></button>
+                                    <div class="reel-info">
+                                        <h4>Seat Covers</h4>
+                                        <p>₹18,499</p>
+                                        <button class="reel-add-to-cart">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Shop by</span>
+                <h2 class="section-title">Popular Categories</h2>
+                <p class="section-desc">Browse through our extensive collection</p>
+            </div>
+
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="/images/interior categories.jpeg" alt="Interior">
+                    <div class="category-content">
+                        <h3>Interior</h3>
+                        <p>124 Products</p>
+                        <a href="/pages/categories.html">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <img src="/images/exterior .jpeg" alt="Exterior">
+                    <div class="category-content">
+                        <h3>Exterior</h3>
+                        <p>89 Products</p>
+                        <a href="/pages/categories.html">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <img src="/images/performance.jpeg" alt="Performance">
+                    <div class="category-content">
+                        <h3>Performance</h3>
+                        <p>67 Products</p>
+                        <a href="/pages/categories.html">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <img src="/images/electronic car.jpeg" alt="Electronics">
+                    <div class="category-content">
+                        <h3>Electronics</h3>
+                        <p>156 Products</p>
+                        <a href="/pages/categories.html">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <img src="/images/light categories.jpeg" alt="Lighting">
+                    <div class="category-content">
+                        <h3>Lighting</h3>
+                        <p>92 Products</p>
+                        <a href="/pages/categories.html">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <img src="/images/sound .jpeg" alt="Audio">
+                    <div class="category-content">
+                        <h3>Audio</h3>
+                        <p>78 Products</p>
+                        <a href="/pages/categories.html">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3>Free Shipping</h3>
+                    <p>On orders above ₹10099</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield"></i>
+                    </div>
+                    <h3>2.5 Year Warranty</h3>
+                    <p>On all products</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-rotate-left"></i>
+                    </div>
+                    <h3>7 Days Return</h3>
+                    <p>Easy returns policy</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-indian-rupee-sign"></i>
+                    </div>
+                    <h3>COD Available</h3>
+                    <p>Pay when you receive</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Customer Love</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-desc">Real reviews from real customers</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The carbon fiber steering wheel is absolutely amazing! Quality is top-notch and installation was easy. Highly recommended!"</p>
+                    <div class="testimonial-user">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+                        <div>
+                            <h4>Rahul Sharma</h4>
+                            <span>Delhi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Best place to buy car accessories in India. Great prices and amazing quality. The LED headlights are game changers!"</p>
+                    <div class="testimonial-user">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User">
+                        <div>
+                            <h4>Priya Patel</h4>
+                            <span>Mumbai</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"The exhaust system sounds incredible! Installation was professional and the customer service was exceptional."</p>
+                    <div class="testimonial-user">
+                        <img src="/images/people 1.jpeg" alt="User">
+                        <div>
+                            <h4>Amit Kumar</h4>
+                            <span>Bangalore</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Join the DriveXpert Family</h2>
+                <p>Subscribe to get exclusive offers, new arrivals, and 10% off on your first order</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎯 Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-gem"></i>
+                        <span>Drive<span class="lux">Lux</span></span>
+                    </div>
+                    <p>India's premier destination for premium car accessories. We bring luxury and performance to your drive.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/hitesh_j7106?igsh=MWpobThuZ3V1MGd0ZA=="><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/17xw2ZrKHj/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://youtube.com/@hiteshjangra7477?si=c3fJfV9MpxdbHC_U"><i class="fab fa-youtube"></i></a>
+                        <a href="https://call.whatsapp.com/video/SRJd2fvhJV24P52q9Sn6r1"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/pages/aboutus.html">About Us</a></li>
+                        <li><a href="/pages/contact.html">Contact Us</a></li>
+                        <li><a href="/pages/faq.html">FAQs</a></li>
+                        <li><a href="/pages/shipping.html">Shipping Policy</a></li>
+                        <li><a href="/pages/return.html">Return Policy</a></li>
+                        <li><a href="/pages/privacy.html">Privacy Policy</a></li>
+                        <li><a href="/pages/terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="/requrepages/interior.html">Interior Accessories</a></li>
+                        <li><a href="/requrepages/exterior.html">Exterior Accessories</a></li>
+                        <li><a href="/requrepages/performance.html">Performance Parts</a></li>
+                        <li><a href="/requrepages/carproduct.html">Car Electronics</a></li>
+                        <li><a href="/requrepages/lights.html">Lighting Solutions</a></li>
+                        <li><a href="/requrepages/audio.html">Audio Systems</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 42, Auto Hub, Andheri East, Mumbai - 400093</li>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> support@drivelux.in</li>
+                        <li><i class="fas fa-clock"></i> Mon - Sat: 10:00 AM - 7:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 DriveLux. All rights reserved. Made with ❤️ in India</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-google-pay"></i>
+                    <i class="fab fa-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 🎯 Quick View Modal -->
+    <div class="modal" id="quickViewModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- 🎯 Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-amount">₹0</span>
+            </div>
+            <button class="btn-primary checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- 🎯 Back to Top -->
+    <button class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="/js/backend.js"></script>
+</body>
+</html
